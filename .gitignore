@@ -1,0 +1,109 @@
+# =========================================================================
+#  ARQUIVO .GITIGNORE APROFUNDADO PARA PROJETOS VUE.JS (Vue 2 & Vue 3)
+#  Este arquivo é projetado para cobrir a maioria dos casos de uso,
+#  incluindo Vite, Vue CLI, testes, linters e configurações de IDE.
+# =========================================================================
+
+# -- Dependências e Pacotes --
+# A pasta node_modules contém todas as dependências do projeto.
+# Ela é recriada localmente com `npm install`, `yarn install` ou `pnpm install`.
+# É a regra MAIS IMPORTANTE em qualquer projeto JavaScript.
+/node_modules
+
+# -- Arquivos de Build e Produção --
+# Pasta de saída padrão para builds de produção do Vite e Vue CLI.
+# Contém os arquivos otimizados e minificados que são enviados para o servidor.
+/dist
+/build
+
+# Se estiver usando Nuxt.js (um framework sobre Vue)
+/.nuxt
+/.output
+
+# -- Arquivos de Log e Cache --
+# Logs gerados por npm, yarn ou pnpm. Podem conter informações sensíveis
+# e são específicos do ambiente local.
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Cache de ferramentas de frontend
+.npm
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# -- Arquivos de Ambiente (Extremamente Importante para Segurança) --
+# Estes arquivos contêm variáveis de ambiente e segredos (chaves de API, etc.).
+# NUNCA devem ser versionados. Em vez disso, versione um arquivo de exemplo.
+# Ex: .env.example
+.env
+.env.local
+.env.*.local
+
+# Se você não quer que NENHUM arquivo .env seja versionado, exceto o de exemplo.
+# .env.*
+# !.env.example
+
+# -- Arquivos de Sistema Operacional --
+# Arquivos gerados por macOS, Windows e Linux que não pertencem ao projeto.
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -- Configurações de IDEs e Editores --
+# Manter as configurações pessoais do editor fora do repositório
+# para evitar conflitos de preferência entre desenvolvedores.
+
+# VSCode
+.vscode/*
+!.vscode/extensions.json  # Opcional: versione para sugerir extensões para a equipe.
+!.vscode/settings.json    # Opcional: versione para padronizar configurações do projeto.
+
+# JetBrains (WebStorm, IntelliJ)
+.idea
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Atom
+.atom/
+
+# -- Ferramentas de Teste e Cobertura de Código --
+# Relatórios e saídas gerados por frameworks de teste como Jest, Vitest, Cypress.
+/coverage
+.nyc_output
+/mochawesome-report
+
+# Arquivos de log do Cypress
+/cypress/videos/
+/cypress/screenshots/
+/cypress/logs/
+
+# -- Arquivos de Lint e Formatação --
+# Cache de ferramentas como ESLint e Prettier.
+.eslintcache
+
+# -- Arquivos Temporários e Diversos --
+# Arquivos temporários de editores
+*~
+*.swp
+*.swo
+
+# Arquivos gerados por ferramentas específicas (ex: Vue CLI UI)
+.vuerc
+
+# Saída de compiladores TypeScript, se aplicável
+*.tsbuildinfo
+
+# Arquivos de dependências de componentes (gerado pelo Volar, antigo Vetur)
+/components.d.ts
+/auto-imports.d.ts
+
+# =========================================================================
+#  FIM DO ARQUIVO .GITIGNORE
+# =========================================================================
